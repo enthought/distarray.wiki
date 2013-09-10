@@ -1,0 +1,4 @@
+Talks by Olivier Grisel using IPython Parallel
+----------------------------------------------
+
+One was mentioned where he has to do more data management than he should.  Maybe this one:  http://pyvideo.org/video/1719/advanced-machine-learning-with-scikit-learn
