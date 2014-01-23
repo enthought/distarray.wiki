@@ -1,5 +1,8 @@
 * [Target Applications](https://github.com/enthought/distarray/wiki/Target-Applications)
 * [Distributed IO](https://github.com/enthought/distarray/wiki/Distributed-IO)
 
-### Notes ###
+### Testing 
+To test distarray run `make test` within the module while running 4 or more (MPI) engines. You can start engines by running `ipcluster start --n=<number of engines> --engines=MPI`.
+
+### Notes
 It would be nice to have a better way to test code that uses MPI.  This project looks promising, but I ran into problems on an initial trial run: https://github.com/dagss/mpinoseutils
