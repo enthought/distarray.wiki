@@ -1,0 +1,29 @@
+Summary of discussion regarding the Context class' redesign / refactor
+=======================================================================
+
+Motivation
+----------
+
+The Context class (formerly named `DistArrayContext`) has several jobs: it manages the state associated with an IPython.parallel DirectView object, it is meant to mimic the numpy top-level namespace (so it's kind of like a package masquerading as a class), and it translates operations on a DistArray object into commands and operations on the LocalArray objects associated with a distributed array.  Its name is very generic which can be another barrier to newcomers: "What's this context thing, and why do I have to create one?  What is it doing under the covers?  Why can't I just use my NumPy functions and arrays like usual?"
+
+To instantiate a context object the user must provide a DirectView object.  We anticipate that for 95% of usecases, users will fire up N MPI engines, create a View using all engines, and create and use a single Context with all these engines for all computations.
+
+We would like to propose an alternate design that:
+
+* more closely follow's NumPy's namespace and API for the 95% usecase above by providing a default context; 
+* reduces the scope and the responsibility of the Context class to just managing communication, and
+* still allows users to handle customized usecases when the default context won't work.
+
+This design will help improve overall design by giving the Context class a well-defined role, and will be much more familiar to users coming from NumPy and porting NumPy code.
+
+Alternative designs
+-------------------
+
+We propose the following:
+
+* reducing the context class to one job: managing the communication between the Client and Engines for DistArray
+* Making all distributed ufunc methods in the Context class into top-level functions in the distarray module.
+* All array creation functions take an optional `context` argument with default `None`, which indicates the default global context should be used.
+* A singleton private Context object is created and initialized at module import time that uses all engines from IPython's direct view.  This is the default context that is used when no context is specified.
+
+All DistArray objects have a `context` attribute that is set at creation time, so the distributed ufuncs and other distarray functions can simply use this context for performing calculations as before.
