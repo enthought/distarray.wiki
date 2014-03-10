@@ -1,5 +1,6 @@
 * [Target Applications](https://github.com/enthought/distarray/wiki/Target-Applications)
 * [Distributed IO](https://github.com/enthought/distarray/wiki/Distributed-IO)
+* [File metadata template](https://github.com/enthought/distarray/wiki/file-metadata-template)
 
 ### Testing 
 To test distarray run `make test` within the module while running 4 or more (MPI) engines. You can start engines by running `ipcluster start --n=<number of engines> --engines=MPI`.
