@@ -1,5 +1,3 @@
-# DistArray -- PyTrilinos communication via the DA protocol
-
 The overall objective is to support bi-directional sharing of distributed arrays via the [distributed array protocol](http://distributed-array-protocol.readthedocs.org/en/rel-0.10.0/).
 
 ## Usecase 1: roundtrip communication with simple array
