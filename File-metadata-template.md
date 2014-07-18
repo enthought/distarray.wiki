@@ -1,3 +1,5 @@
+The following template should be at the top of every DistArray file:
+
 ```python
 # encoding: utf-8
 #----------------------------------------------------------------------------
