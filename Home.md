@@ -9,6 +9,7 @@ Design documentation and discussion:
 * [[Target Applications]] - Target applications for DistArray.
 * [[Distributed IO]] - References on Distribution IO
 * [[DistArray and PyTrilinos | DistArray PyTrilinos communication via the DA protocol]] - Interfacing with PyTrilinos.
+* [[Unimplemented DistArray methods and functions]] - NumPy functions and methods we should implement.
 
 Miscellaneous:
 * [Quotes](https://github.com/enthought/distarray/wiki/inspiration)
