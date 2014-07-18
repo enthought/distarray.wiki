@@ -1,4 +1,4 @@
-Welcome to the DistArray project wiki. This wiki includes information about the project, its design, and its development and use.  This is a place for less formal and more ephemeral documentation than you will find in our `docs` directory and at `distarray.readthedocs.org`.
+Welcome to the DistArray project wiki. This wiki includes information about the project, its design, and its development and use.  This is a place for less formal and more ephemeral documentation than you will find in our `docs` directory and at `distarray.readthedocs.org`.  For more information on contributing, please contact us at `distarray@googlegroups.com` or on the `#distarray` IRC channel on freenode.
 
 Developer references:
 * [[File Metadata Template]] - to be placed at the top of all source files in the project.
