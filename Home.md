@@ -1,8 +1,14 @@
 Welcome to the DistArray project wiki. This wiki includes information about the project, its design, and its development and use.  This is a place for less formal and more ephemeral documentation than you will find in our `docs` directory and at `distarray.readthedocs.org`.
 
-Design and Developer documentation:
-* [File metadata template](https://github.com/enthought/distarray/wiki/file-metadata-template)
-* [Target Applications](https://github.com/enthought/distarray/wiki/Target-Applications)
-* [Distributed IO](https://github.com/enthought/distarray/wiki/Distributed-IO)
+Developer references:
+* [[File Metadata Template]] - to be placed at the top of all source files in the project.
+* [[SBIR Funding Acknowledgement]] - to be used in all presentations and publications on DistArray.
+* [[Running a simple remote cluster]] - for testing DistArray with a remote IPython cluster.
+
+Design documentation and discussion:
+* [[Target Applications]] - Target applications for DistArray.
+* [[Distributed IO]] - References on Distribution IO
+* [[DistArray and PyTrilinos | DistArray PyTrilinos communication via the DA protocol]] - Interfacing with PyTrilinos.
+
+Miscellaneous:
 * [Quotes](https://github.com/enthought/distarray/wiki/inspiration)
-* [DistArray PyTrilinos communication via the DA protocol](https://github.com/enthought/distarray/wiki)
