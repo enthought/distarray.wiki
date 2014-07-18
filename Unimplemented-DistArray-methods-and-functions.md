@@ -1,4 +1,4 @@
-A lot of functions on LocalArrays that simply raised `NotImplementedError` have been removed. These  really make more sense as functions on DistArrays. I think i've removed most of the ones that are already implemented.
+A lot of functions on LocalArrays that simply raised `NotImplementedError` were removed, and make more sense as functions on DistArrays.
 
 See the removed code here:
 https://github.com/cowlicks/distarray/commit/402a86f22211d634a09c9cc9bc477ae4a855debf#diff-140d7adf5fda24d077d026ea51152f57R1151
