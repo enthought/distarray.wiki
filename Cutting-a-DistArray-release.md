@@ -4,8 +4,9 @@ Steps to cutting a DistArray release:
 1. Make sure all the examples still work and the tests pass.
 1. Update `features.ipynb` to reflect any added features in this release.
 1. Update the API docs: `distarray/docs/source/distarray.rst` and friends.
-1. Update any other related docs (in `docs`, `README.rst` etc.).
 1. Add a release notes document: `distarray/docs/source/releases/release-<version>.rst`.
+1. Update any other related docs (in `docs`, `README.rst` etc.).
+1. Update the website (at least add the new release-notes).
 1. Update `MANIFEST.in` (if necessary; check the output of `python setup.py sdist`).
 1. Bump version numbers in the code and docs to the release version (probably just remove `-dev`).
 1. Tag the release and push it to GitHub.
