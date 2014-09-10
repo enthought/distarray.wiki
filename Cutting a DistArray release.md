@@ -12,7 +12,7 @@ Steps to cutting a DistArray release:
 1. Tag the release and push it to GitHub.
 1. Edit the release notes on GitHub (just use the release notes document).
 1. Add a version of the docs on `distarray.readthedocs.org` for the tagged version.
-1. Push the release to PyPI.
+1. Push the release to PyPI (check out the tagged version and push from it).
 1. Announce the release (on relevant mailing lists and elsewhere).
 1. Close the release milestone on GitHub.
 1. Bump version numbers in code and docs to  `<next-version>-dev`.
