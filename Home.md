@@ -1,4 +1,4 @@
-Welcome to the DistArray project wiki.  Here we include information about the design and development of DistArray as well as less formal and more ephemeral documentation than you will find in our `docs` directory and at `distarray.readthedocs.org`.  For more information on contributing, please contact us at `distarray@googlegroups.com` or on the `#distarray` IRC channel on freenode.
+Welcome to the DistArray project wiki.  Here we include information about the design and development of DistArray as well as less formal and more ephemeral documentation than you will find in our `docs` directory and at `distarray.readthedocs.org`.  For more information on contributing, please contact us at `distarray@googlegroups.com`.
 
 Developer references:
 * [[Cutting a DistArray Release]]
